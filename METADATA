@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/gflags/gflags.git"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/gflags/gflags.git"
+    version: "e171aa2d15ed9eb17054558e0b3a6a413bb01067"
+    closest_version: "v2.2.2"
   }
-  version: "v2.2.2"
   license_type: NOTICE
   last_upgrade_date {
     year: 2019
